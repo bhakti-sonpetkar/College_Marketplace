@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listings - CollegeMarketplace</title>
+    <link rel="stylesheet" href="College_mp.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    CollegeMarketplace
+                </a>
+                <ul class="nav-links">
+                    <li><a href="Index.html">Home</a></li>
+                    <li><a href="Categories.html">Categories</a></li>
+                    <li><a href="Listings.html" class="active">Listings</a></li>
+                    <li><a href="How_it_works.html">How It Works</a></li>
+                    <li><a href="About_us.html">About Us</a></li>
+                </ul>
+                <div class="auth-buttons">
+                    <a href="#" class="btn btn-outline">Sign In</a>
+                    <a href="#" class="btn">Sign Up</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="listings-header">
+        <div class="container">
+            <h1>Browse All Listings</h1>
+            <p>Discover everything available on your campus marketplace. From textbooks to furniture, find exactly what you need.</p>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-container">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" class="search-input" id="searchInput" placeholder="Search for items...">
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all">All Items</button>
+                <button class="filter-btn" data-filter="textbooks">Textbooks</button>
+                <button class="filter-btn" data-filter="electronics">Electronics</button>
+                <button class="filter-btn" data-filter="furniture">Furniture</button>
+                <button class="filter-btn" data-filter="clothing">Clothing</button>
+                <button class="filter-btn" data-filter="transportation">Transportation</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Listings Section -->
+    <section class="listings-main">
+        <div class="container">
+            <h2 class="section-title">All Listings</h2>
+            <div class="listings-grid" id="listingsGrid">
+                <!-- Product listings will be dynamically filtered by JavaScript -->
+                <div class="listing-card" data-category="textbooks">
+                    <div class="listing-image">
+                        <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Calculus Textbook">
+                    </div>
+                    <div class="listing-details">
+                        <h3>Calculus Textbook - Like New</h3>
+                        <p class="listing-price">₹3,700 </p>
+                        <p>Used only one semester, no highlights or markings.</p>
+                        <span class="listing-category">Textbooks</span>
+                    </div>
+                </div>
+                <div class="listing-card" data-category="electronics">
+                    <div class="listing-image">
+                        <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1032&q=80" alt="MacBook Pro">
+                    </div>
+                    <div class="listing-details">
+                        <h3>MacBook Pro 2020</h3>
+                        <p class="listing-price">₹70,000 </p>
+                        <p>13-inch, 256GB SSD, excellent condition.</p>
+                        <span class="listing-category">Electronics</span>
+                    </div>
+                </div>
+                <div class="listing-card" data-category="furniture">
+                    <div class="listing-image">
+                        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Desk Chair">
+                    </div>
+                    <div class="listing-details">
+                        <h3>Ergonomic Desk Chair</h3>
+                        <p class="listing-price">₹6,200 </p>
+                        <p>Hardly used, very comfortable for studying.</p>
+                        <span class="listing-category">Furniture</span>
+                    </div>
+                </div>
+                <div class="listing-card" data-category="electronics">
+                    <div class="listing-image">
+                        <img src="https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="iPad Pro">
+                    </div>
+                    <div class="listing-details">
+                        <h3>iPad Pro 11-inch</h3>
+                        <p class="listing-price">₹45,000 </p>
+                        <p>128GB, Wi-Fi, with Apple Pencil included.</p>
+                        <span class="listing-category">Electronics</span>
+                    </div>
+                </div>
+                <div class="listing-card" data-category="textbooks">
+                    <div class="listing-image">
+                        <img src="https://images.unsplash.com/photo-1568667256549-094345857637?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=715&q=80" alt="Physics Textbook">
+                    </div>
+                    <div class="listing-details">
+                        <h3>Physics Textbook - 12th Edition</h3>
+                        <p class="listing-price">₹2,800 </p>
+                        <p>Good condition, some highlighting in first few chapters.</p>
+                        <span class="listing-category">Textbooks</span>
+                    </div>
+                </div>
+                <div class="listing-card" data-category="clothing">
+                    <div class="listing-image">
+                        <img src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="College Hoodie">
+                    </div>
+                    <div class="listing-details">
+                        <h3>University Hoodie (Medium)</h3>
+                        <p class="listing-price">₹1,500 </p>
+                        <p>Brand new with tags, never worn.</p>
+                        <span class="listing-category">Clothing</span>
+                    </div>
+                </div>
+                <div class="listing-card" data-category="transportation">
+                    <div class="listing-image">
+                        <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Mountain Bike">
+                    </div>
+                    <div class="listing-details">
+                        <h3>Mountain Bike - 21 Speed</h3>
+                        <p class="listing-price">₹8,500 </p>
+                        <p>Good condition, recently serviced. Perfect for campus.</p>
+                        <span class="listing-category">Transportation</span>
+                    </div>
+                </div>
+                <div class="listing-card" data-category="furniture">
+                    <div class="listing-image">
+                        <img src="https://images.unsplash.com/photo-1503602642458-232111445657?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Study Desk">
+                    </div>
+                    <div class="listing-details">
+                        <h3>Study Desk with Drawers</h3>
+                        <p class="listing-price">₹4,200 </p>
+                        <p>Compact design, perfect for dorms and small spaces.</p>
+                        <span class="listing-category">Furniture</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>CollegeMarketplace</h3>
+                    <p>The trusted platform for campus buying and selling.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Listings</a></li>
+                        <li><a href="#">Categories</a></li>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Safety Tips</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Download Our App</h3>
+                    <p>Buy and sell on the go with our mobile app.</p>
+                    <div class="app-download">
+                        <a href="#">
+                            <img src="https://developer.apple.com/app-store/marketing/guidelines/images/badge-download-on-the-app-store.svg" alt="Download on the App Store">
+                        </a>
+                        <a href="#">
+                            <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 CollegeMarketplace. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+<script src="College_mp.js"></script>
+</body>
+</html>
